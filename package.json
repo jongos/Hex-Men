@@ -1,9 +1,13 @@
 {
   "name": "hex-men",
-  "private": true,
+  "description": "Install and update Hex Men AI agent skills individually or in curated bundles.",
+  "repository": "github:jongos/Hex-Men",
+  "homepage": "https://jongos.github.io/Hex-Men/",
+  "license": "UNLICENSED",
+  "keywords": ["agent-skills", "codex", "claude-code", "hex-men"],
   "version": "0.1.0",
   "bin": { "hex-men": "hex-men.mjs" },
   "engines": { "node": ">=22.20.0" },
-  "files": ["hex-men.mjs", "catalog.json"],
+  "files": ["hex-men.mjs", "catalog.json", "INSTALL.md"],
   "scripts": { "test": "node --test test.mjs" }
 }
