@@ -10,64 +10,69 @@
       "repository": "https://github.com/jongos/Dazzler",
       "default_branch": "main",
       "visibility_at_verification": "public",
-      "role": "Create and refine expressive visual interfaces",
+      "role": "Shape typography, color, layout and imagery around the task and your brand.",
       "status": "Public skill with documented installation options",
       "entrypoint": "README.md",
       "skill": {
         "name": "dazzler-frontend",
         "path": "skills/dazzler-frontend/SKILL.md"
-      }
+      },
+      "getting_started": "https://github.com/jongos/Dazzler#start-with-the-outcome"
     },
     {
       "name": "Longshot",
       "repository": "https://github.com/jongos/Longshot",
       "default_branch": "main",
       "visibility_at_verification": "public",
-      "role": "Independently test rendered UI tasks and provide replayable evidence",
+      "role": "Follow visible cues, check the result and capture steps to reproduce obstacles.",
       "status": "Public review skill; agent inspection is not human research",
       "entrypoint": "README.md",
       "skill": {
         "name": "longshot-human-centered-ui",
         "path": "skills/longshot-human-centered-ui/SKILL.md"
-      }
+      },
+      "getting_started": "https://github.com/jongos/Longshot#give-it-a-goal"
     },
     {
       "name": "Style Science",
       "repository": "https://github.com/jongos/style-science",
       "default_branch": "main",
       "visibility_at_verification": "public",
-      "role": "Provide inspectable design reasoning, constraints and evidence",
+      "role": "Compare observations with declared requirements in JavaScript or Python. See what passes, fails or remains unknown.",
       "status": "GDC-0 early engineering prototype; not a validated design-quality model",
       "entrypoint": "README.md",
-      "skill": null
+      "skill": null,
+      "getting_started": "https://github.com/jongos/style-science#try-the-core"
     },
     {
       "name": "Spiral",
       "repository": "https://github.com/jongos/Spiral",
       "default_branch": "main",
       "visibility_at_verification": "public",
-      "verified_on": "2026-10-24",
-      "role": "Rehearse role-limited asynchronous workflows before building",
-      "status": "Research-informed draft; structural review only, no human efficacy validation",
+      "role": "Trace what each person can see and do when a decision arrives late or a notification fails.",
+      "status": "Public agent skill for workflow rehearsal",
       "entrypoint": "README.md",
       "skill": {
         "name": "spiral-workflow-rehearsal",
         "path": "skills/spiral-workflow-rehearsal/SKILL.md"
-      }
+      },
+      "verified_on": "2026-10-30",
+      "getting_started": "https://github.com/jongos/Spiral#rehearse-a-workflow"
     },
     {
       "name": "Shatterstar",
       "repository": "https://github.com/jongos/Shatterstar",
       "default_branch": "main",
       "visibility_at_verification": "public",
-      "verified_on": "2026-10-24",
-      "role": "Propose reversible evidence-backed simplification while preserving important tasks",
-      "status": "Research-informed draft; structural review only, no human efficacy validation",
+      "role": "Compare simpler options, protect recovery paths and question storage and memory costs.",
+      "status": "Public agent skill for product and implementation review",
       "entrypoint": "README.md",
       "skill": {
         "name": "shatterstar-product-simplification",
         "path": "skills/shatterstar-product-simplification/SKILL.md"
-      }
+      },
+      "verified_on": "2026-10-30",
+      "getting_started": "https://github.com/jongos/Shatterstar#install-and-try-it"
     },
     {
       "name": "Mojo",
@@ -75,27 +80,29 @@
       "default_branch": "main",
       "visibility_at_verification": "public",
       "verified_on": "2026-10-24",
-      "role": "Remove repetition, needless nuance and overly cautious language from AI outputs",
+      "role": "Cut repetition while keeping your voice, facts and conditions that affect a decision.",
       "status": "Public writing skill",
       "entrypoint": "README.md",
       "skill": {
         "name": "mojo-language",
         "path": "skills/mojo-language/SKILL.md"
-      }
+      },
+      "getting_started": "https://github.com/jongos/Mojo#use-mojo"
     },
     {
       "name": "Colossus",
       "repository": "https://github.com/jongos/Colossus",
       "default_branch": "main",
-      "visibility_at_verification": "public",
-      "verified_on": "2026-10-24",
-      "role": "Inventory selected developer workspaces read-only and surface evidence-backed questions",
-      "status": "Experimental Windows-first read-only milestone 7 (v0.7.0); every candidate remains protected",
+      "role": "Survey workspace metadata on Windows, macOS or Linux. Separate cleanup permanently deletes eligible files on local Windows NTFS only after user approval of each exact plan.",
+      "status": "Experimental Rust CLI and Codex/Claude skill; v0.9.0 supports permanent exact-file deletion on local Windows NTFS with fresh plan approval. Audit and portable metadata survey remain read-only. No redistribution license selected.",
       "entrypoint": "README.md",
       "skill": {
         "name": "colossus",
         "path": "skills/colossus/SKILL.md"
-      }
+      },
+      "visibility_at_verification": "public",
+      "verified_on": "2026-10-30",
+      "getting_started": "https://github.com/jongos/Colossus#build-and-use"
     }
   ]
 }

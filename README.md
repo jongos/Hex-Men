@@ -4,45 +4,29 @@
 
 **Extraordinary powers. One mission: better products.**
 
-Every product has an origin story. Too many end with twelve tabs, a mystery button and “We’re delighted to inform you that your request may have been successfully submitted.”
+A polished screen can still leave someone wondering whether their request went through. Hex Men brings together seven independent projects for AI agents. Pick one for the job or use what it finds to guide the next.
 
-**Time to assemble the Hex Men!**
-
-Hex(idecimal) Men brings together seven independent skills and tools for AI agents: design with character, inspectable design decisions, UI/UX testing, workflow rehearsal, product simplification, sharper writing and developer-workspace audits.
-
-Your villains: confusing interfaces, dropped handoffs, feature bloat, workspace mysteries and copy that takes three paragraphs to say “Done.”
-
-## The Problem
-
-Making a digital product takes many different jobs: designing it, checking its reasoning, testing it, working out how work passes between people, trimming it, writing its words and keeping the developer workspace tidy.
-
-Each job needs a different kind of help.
-
-## What This Does About It
-
-Hex Men is a directory of seven separate projects. Each one helps with a single job. Use one on its own, or carry what one finds into the next. None of them depends on another.
-
-Most are skills: folders of instructions you add to an AI agent. Style Science and Colossus also include programming tools.
-
-**Example.** In the README’s made-up example, an approval screen never tells the person who asked what the result was. Spiral spots the missing step. Dazzler designs a clear status. Longshot walks through the journey. Mojo writes the line people need: “Approved. Your final version is ready.”
+[Visit the website](https://jongos.github.io/Hex-Men/) · [Meet the team](#meet-the-team) · [Enter the Danger Room](#enter-the-danger-room) · [Skill names and prompts](REFERENCE.md) · [JSON catalog](catalog.json)
 
 ## Meet the Team
 
-| Recruit | Signature Power | Send Them In When… |
+| Choose a task | Project | What you get |
 |---|---|---|
-| **[Dazzler](https://github.com/jongos/Dazzler)** | **Give the brief stage presence.** Shape typography, color and layout across websites, interfaces, documents and slides. | Your product needs a visual voice, your dashboard needs hierarchy or your presentation needs a stronger direction. |
-| **[Longshot](https://github.com/jongos/Longshot)** | **Don’t leave usability to luck.** Follow interface journeys and report obstacles with replayable steps and acceptance tests. | The happy path works, but you need to know what happens when someone gets interrupted, returns later or tries to find the result. |
-| **[Style Science](https://github.com/jongos/style-science)** | **Bring the lab to the lineup.** Connect design requirements to measurable observations and report pass, fail or unknown. | “Make it better” needs to become a requirement you can inspect, compare and discuss. |
-| **[Spiral](https://github.com/jongos/Spiral)** | **Keep every handoff in the choreography.** Rehearse who can see, act, wait and recover across multi-person workflows. | A request moves between people, a notification fails or nobody knows whose move it is. |
-| **[Shatterstar](https://github.com/jongos/Shatterstar)** | **Cut through the bloat.** Propose what to remove, combine, hide or defer while preserving essential tasks. | Three screens do the work of one, settings have become a maze or simplification needs a rollback plan. |
-| **[Mojo](https://github.com/jongos/Mojo)** | **Give every word a job.** Cut repetition and cautious padding while preserving facts, useful qualifications and your voice. | Your agent sounds like it’s being paid by the caveat. |
-| **[Colossus](https://github.com/jongos/Colossus)** | **Armored reconnaissance for your workspace.** Inventory explicitly selected developer folders and surface evidence-backed questions for investigation. | You need to understand what’s in a Windows workspace before making cleanup decisions. Phase 1 audits only; every candidate stays protected. |
+| [Design a site, app, report or deck](https://github.com/jongos/Dazzler#start-with-the-outcome) | **[Dazzler](https://github.com/jongos/Dazzler)** | Shape typography, color, layout and imagery around the task and your brand. |
+| [Test a working interface](https://github.com/jongos/Longshot#give-it-a-goal) | **[Longshot](https://github.com/jongos/Longshot)** | Follow visible cues, check the result and capture steps to reproduce obstacles. |
+| [Check a design requirement](https://github.com/jongos/style-science#try-the-core) | **[Style Science](https://github.com/jongos/style-science)** | Compare observations with declared requirements in JavaScript or Python. See what passes, fails or remains unknown. |
+| [Rehearse a handoff](https://github.com/jongos/Spiral#rehearse-a-workflow) | **[Spiral](https://github.com/jongos/Spiral)** | Trace what each person can see and do when a decision arrives late or a notification fails. |
+| [Simplify a product or implementation plan](https://github.com/jongos/Shatterstar#install-and-try-it) | **[Shatterstar](https://github.com/jongos/Shatterstar)** | Compare simpler options, protect recovery paths and question storage and memory costs. |
+| [Edit copy, documents or agent updates](https://github.com/jongos/Mojo#use-mojo) | **[Mojo](https://github.com/jongos/Mojo)** | Cut repetition while keeping your voice, facts and conditions that affect a decision. |
+| [Investigate disk usage](https://github.com/jongos/Colossus#build-and-use) | **[Colossus](https://github.com/jongos/Colossus)** | Survey workspace metadata on Windows, macOS or Linux. Separate cleanup permanently deletes eligible files on local Windows NTFS only after user approval of each exact plan. |
+
+**Picking your first recruit?** Start with Spiral while the workflow is still a sketch. Once you can click through it, send Longshot to check the result.
 
 ## Enter the Danger Room
 
 **Training scenario: an approval flow with a disappearing ending.**
 
-The Hex suite is largely for  working on design projects: app development, document creation, front-end engineering, UI designs, and the related copy. Each of these skills are designed to help make agent work feel more human. Each skill takes an approach based on design principles and take a computational approach to design instead of being trained 'copying' existing websites.  
+A manager approves a request. The screen says “Success.” The requester is still waiting. Where did the decision go?
 
 Here’s how the team could tackle it:
 
@@ -53,23 +37,9 @@ Here’s how the team could tackle it:
 5. **Shatterstar challenges the extra screens.** Could one destination replace three? Check that retrieval, comparison, export and recovery still work.
 6. **Mojo writes the line people actually need.** “Approved. Your final version is ready.”
 
-**Meanwhile, back at headquarters:** Colossus inventories the selected Windows development folders and surfaces questions worth investigating. It leaves every candidate protected and performs no cleanup. Even the heavy hitter knows when to keep its hands off.
+**Meanwhile, back at headquarters:** Colossus inventories the selected Windows development folders and surfaces questions worth investigating. Audit findings never authorize deletion. Restricted cleanup requires explicit approval of an exact-file plan. Even the heavy hitter knows when to keep its hands off.
 
 That’s a team-up you direct. Hex Men is a directory of independent projects; choose one for a focused job or carry its findings into the next.
-
-## Choose Your First Mission
-
-| Your Mission | Your First Recruit |
-|---|---|
-| “Agent skill that helps agents product design work that doesn't feel 'AI'.” | [Dazzler](https://github.com/jongos/Dazzler#start-with-the-outcome) |
-| “An agent skill that helps it test your apps like a person.” | [Longshot](https://github.com/jongos/Longshot#give-it-a-goal) |
-| “The foundational 'science' behind various design tools.” | [Style Science](https://github.com/jongos/style-science#try-the-core) |
-| “Workflow testing with arms.” | [Spiral](https://github.com/jongos/Spiral#rehearse-a-workflow) |
-| “Cut through the noise by finding what can be eliminated from a design.” | [Shatterstar](https://github.com/jongos/Shatterstar#make-the-case-for-simplification) |
-| “Copy-controls that reduce AI redundancy and 'slop'.” | [Mojo](https://github.com/jongos/Mojo#use-mojo) |
-| “Heavy duty cleanup behind your projects. What files can be moved out of the way?” | [Colossus](https://github.com/jongos/Colossus#build-and-use) |
-
-Dazzler, Longshot, Spiral, Shatterstar and Mojo are agent skills. Follow each repository’s setup instructions for your compatible agent. Style Science provides JavaScript and Python tools. Colossus pairs a Rust CLI with a Codex/Claude skill; its experimental Phase 1 scanner currently supports Windows only.
 
 Already installed Mojo? Try:
 
@@ -78,22 +48,7 @@ Use $mojo-language to rewrite this product overview.
 Keep the facts and personality. Cut repetition and needless caveats.
 ```
 
-[Browse the landing page](docs/index.html) · [Project catalog](catalog.json) · [Detailed collection reference](REFERENCE.md)
-
-## Part of the Hex Men Collection
-
-[Hex Men](https://github.com/jongos/Hex-Men) is a directory of independent projects by Jon Gosier. Each project stands on its own; these are its members.
-
-| Project | What It Does |
-|---|---|
-| **Hex Men** (this repository) | Directory of independent projects |
-| [Dazzler](https://github.com/jongos/Dazzler) | Create and refine expressive visual interfaces |
-| [Longshot](https://github.com/jongos/Longshot) | Independently test rendered UI tasks and provide replayable evidence |
-| [Style Science](https://github.com/jongos/style-science) | Provide inspectable design reasoning, constraints and evidence |
-| [Spiral](https://github.com/jongos/Spiral) | Rehearse role-limited asynchronous workflows before building |
-| [Shatterstar](https://github.com/jongos/Shatterstar) | Propose reversible evidence-backed simplification while preserving important tasks |
-| [Mojo](https://github.com/jongos/Mojo) | Remove repetition, needless nuance and overly cautious language from AI outputs |
-| [Colossus](https://github.com/jongos/Colossus) | Inventory selected developer workspaces read-only and surface evidence-backed questions |
+[Landing page source](docs/index.html) · [Project catalog](catalog.json) · [Detailed collection reference](REFERENCE.md)
 
 ## License
 
