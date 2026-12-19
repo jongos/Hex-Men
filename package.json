@@ -1,0 +1,9 @@
+{
+  "name": "hex-men",
+  "private": true,
+  "version": "0.1.0",
+  "bin": { "hex-men": "hex-men.mjs" },
+  "engines": { "node": ">=22.20.0" },
+  "files": ["hex-men.mjs", "catalog.json"],
+  "scripts": { "test": "node --test test.mjs" }
+}
