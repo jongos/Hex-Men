@@ -53,7 +53,7 @@ Keep source, issues and releases in the individual repositories. To update this 
 
 ## Landing Page Source
 
-[Preview source](docs/index.html) Â· [Design notes](docs/DESIGN.md). The responsive static page is checked in but not publicly deployed. To preview a local checkout with Python available, run `python -m http.server 8000 --bind 127.0.0.1 --directory docs` and open `http://127.0.0.1:8000`. No installation is needed for the site itself.
+[Preview source](docs/index.html) Â· [Design notes](docs/DESIGN.md). [Visit the Hex Men website](https://jongos.github.io/Hex-Men/). To preview a local checkout with Python available, run `python -m http.server 8000 --bind 127.0.0.1 --directory docs` and open `http://127.0.0.1:8000`. No installation is needed for the site itself.
 
 The page uses original vector illustrations and locally bundled Inter and League Gothic fonts, with their notices in `docs/fonts/`. Public hosting or Pages configuration requires a separate publication decision; repository visibility remains unchanged.
 

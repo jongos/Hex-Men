@@ -4,9 +4,9 @@
 
 **Extraordinary powers. One mission: better products.**
 
-Hex Men brings together seven independent projects for AI agents. Choose a task to jump straight to setup and examples.
+A polished screen can still leave someone wondering whether their request went through. Hex Men brings together seven independent projects for AI agents. Pick one for the job or use what it finds to guide the next.
 
-[Meet the team](#meet-the-team) · [Enter the Danger Room](#enter-the-danger-room) · [Skill names and prompts](REFERENCE.md) · [JSON catalog](catalog.json)
+[Visit the website](https://jongos.github.io/Hex-Men/) · [Meet the team](#meet-the-team) · [Enter the Danger Room](#enter-the-danger-room) · [Skill names and prompts](REFERENCE.md) · [JSON catalog](catalog.json)
 
 ## Meet the Team
 
