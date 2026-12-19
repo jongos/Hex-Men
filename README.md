@@ -10,13 +10,16 @@ A polished screen can still leave someone wondering whether their request went t
 
 ## Assemble Your Team
 
-From a Hex Men checkout with Node.js 22.20+ and Git:
+With Node.js 22.20+ and Git, preview a bundle, install it or add a single skill.
 
 ```sh
-node hex-men.mjs install design    # Dazzler and Mojo
-node hex-men.mjs install longshot  # Add one skill
-node hex-men.mjs update            # Refresh managed skills
+npx github:jongos/Hex-Men install design --dry-run
+npx github:jongos/Hex-Men install design    # Dazzler and Mojo
+npx github:jongos/Hex-Men install longshot  # Add one skill
+npx github:jongos/Hex-Men update            # Refresh managed skills
 ```
+
+The **review** bundle includes Spiral, Longshot and Shatterstar. Use `npx github:jongos/Hex-Men install all` for all six skills. Colossus needs its separate CLI. Style Science is a standalone toolkit.
 
 [Browse bundles, preview changes and choose an install directory](INSTALL.md)
 
