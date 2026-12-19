@@ -6,3 +6,5 @@
 
 /* Collection roster and mission briefing. */
 .hex h1{font-size:clamp(48px,7vw,100px);overflow-wrap:anywhere}.hero-mission{font-size:clamp(21px,2.4vw,32px);line-height:1.25;font-weight:650;color:var(--accent);max-width:30ch}.mission{display:block;margin-top:12px;opacity:.85}.steps{padding:0;list-style:none;counter-reset:mission;margin-bottom:40px}.step{counter-increment:mission}.step h3:before{content:counter(mission,decimal-leading-zero) " / ";color:var(--accent)}.mission-links{max-width:850px;margin:30px 0}.mission-links p{display:flex;justify-content:space-between;gap:24px;border-top:1px solid var(--line);padding:18px 0;margin:0}.mission-links a{font-weight:700;flex-shrink:0}.evidence p{max-width:60ch}.hex .step{display:block}.hex .step h3{margin-bottom:16px}@media(max-width:600px){.mission-links p{flex-direction:column;gap:8px}.hex .hero h1{font-size:clamp(42px,10.5vw,64px)}}
+
+#install pre{background:#151022;color:var(--accent);padding:1.2em;max-width:64ch;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.9;font-size:clamp(13px,2vw,17px)}
