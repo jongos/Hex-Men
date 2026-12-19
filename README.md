@@ -2,11 +2,11 @@
 
 # Hex Men
 
-**Extraordinary powers. One mission: better products.**
+## Beyond Imitation
 
-A polished screen can still leave someone wondering whether their request went through. Hex Men brings together seven independent projects for AI agents. Pick one for the job or use what it finds to guide the next.
+Seven tools and skills that help AI agents reason about design, develop original solutions and explain their decisions.
 
-[Visit the website](https://jongos.github.io/Hex-Men/) · [Meet the team](#meet-the-team) · [Enter the Danger Room](#enter-the-danger-room) · [Skill names and prompts](REFERENCE.md) · [JSON catalog](catalog.json)
+[Read the manifesto](#the-hex-men-manifesto) · [Install skills](#assemble-your-team) · [Visit the website](https://jongos.github.io/Hex-Men/) · [Meet the team](#meet-the-team) · [Enter the Danger Room](#enter-the-danger-room) · [Skill names and prompts](REFERENCE.md) · [JSON catalog](catalog.json)
 
 ## Assemble Your Team
 
@@ -36,6 +36,28 @@ The **review** bundle includes Spiral, Longshot and Shatterstar. Use `npx github
 | [Investigate disk usage](https://github.com/jongos/Colossus#build-and-use) | **[Colossus](https://github.com/jongos/Colossus)** | Survey workspace metadata on Windows, macOS or Linux. Separate cleanup permanently deletes eligible files on local Windows NTFS only after user approval of each exact plan. |
 
 **Picking your first recruit?** Start with Spiral while the workflow is still a sketch. Once you can click through it, send Longshot to check the result.
+
+## The Hex Men Manifesto
+
+A designer puts the date in the largest type on a concert poster. Why the date? Because the band just rescheduled. Everyone already knows who’s playing.
+
+Years of practice can make that choice feel intuitive. An AI agent can reproduce the look of the poster and miss the one thing the audience needs to know.
+
+### Teach the Principles
+
+Ask what changed, who needs to know and what they should do next. On the poster, the new date takes the lead. On the ticket page, the same reasoning puts “Your ticket is still valid” beside it.
+
+### Make Room for Original Work
+
+When a machine can reproduce a distinctive style in seconds, creators have good reason to worry about how their work gets used. We want people to be able to brief an agent with a goal and a set of constraints without handing it another designer’s work to imitate.
+
+### Show the Work
+
+Give the person directing the work something they can challenge. Which requirement drove the choice? What alternative did the agent consider? What evidence would change the decision? If readers still turn up on the wrong night, a beautiful poster has failed.
+
+Hex Men works with pretrained models. It can’t change their training history or guarantee originality. What we can ask for is a record of the brief, the decisions and the checks behind the result.
+
+**Teach the principles. Encourage originality. Show the work.**
 
 ## Enter the Danger Room
 
