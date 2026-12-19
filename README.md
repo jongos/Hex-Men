@@ -8,6 +8,18 @@ A polished screen can still leave someone wondering whether their request went t
 
 [Visit the website](https://jongos.github.io/Hex-Men/) · [Meet the team](#meet-the-team) · [Enter the Danger Room](#enter-the-danger-room) · [Skill names and prompts](REFERENCE.md) · [JSON catalog](catalog.json)
 
+## Assemble Your Team
+
+From a Hex Men checkout with Node.js 22.20+ and Git:
+
+```sh
+node hex-men.mjs install design    # Dazzler and Mojo
+node hex-men.mjs install longshot  # Add one skill
+node hex-men.mjs update            # Refresh managed skills
+```
+
+[Browse bundles, preview changes and choose an install directory](INSTALL.md)
+
 ## Meet the Team
 
 | Choose a task | Project | What you get |

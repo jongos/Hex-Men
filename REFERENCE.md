@@ -43,7 +43,7 @@ After making a skill available in a compatible host, example requests are:
 
 - `Use $mojo-language to cut repetition, needless nuance and overly cautious language from this output.`
 
-For Style Science, begin with its README and integration documentation. There is no collection-wide skill identifier, universal installer or implied permission to change an application, run experiments or send external messages.
+For Style Science, begin with its README and integration documentation. The [Hex Men installer](INSTALL.md) manages six skill folders. Installing a skill grants no permission to change an application, run experiments or send external messages.
 
 ## Catalog and maintenance
 
