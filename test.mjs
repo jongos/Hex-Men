@@ -56,3 +56,13 @@ test('unmanaged skills survive and failed downloads do not activate partial bund
   }), /offline/)
   assert.deepEqual(fs.readdirSync(dir), ['mojo-language'])
 })
+
+test('Incursion installs alone and once in all', t => {
+  const {calls, invoke} = setup(t)
+  invoke(['install', 'incursion'])
+  assert.deepEqual(calls, ['Incursion'])
+  const bundle = setup(t)
+  bundle.invoke(['install', 'all', 'incursion'])
+  assert.equal(bundle.calls.length, 7)
+  assert.equal(bundle.calls.filter(name => name === 'Incursion').length, 1)
+})

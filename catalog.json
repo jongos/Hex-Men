@@ -103,6 +103,21 @@
       "visibility_at_verification": "public",
       "verified_on": "2026-10-30",
       "getting_started": "https://github.com/jongos/Colossus#build-and-use"
+    },
+    {
+      "name": "Incursion",
+      "repository": "https://github.com/jongos/Incursion",
+      "default_branch": "main",
+      "visibility_at_verification": "public",
+      "verified_on": "2026-12-23",
+      "role": "Compare two or more product references and turn their strongest ideas into an original design and build plan.",
+      "status": "Codex skill for product synthesis. Plans by default.",
+      "entrypoint": "README.md",
+      "skill": {
+        "name": "incursion",
+        "path": "skills/incursion/SKILL.md"
+      },
+      "getting_started": "https://github.com/jongos/Incursion#install"
     }
   ]
 }

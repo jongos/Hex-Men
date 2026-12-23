@@ -2,11 +2,11 @@
 
 [Return to Hex Men](README.md).
 
-![Hex Men â€” Seven Projects. Distinct Roles.](docs/readme-banner.svg)
+![Hex Men â€” Eight Projects. Distinct Roles.](docs/readme-banner.svg)
 
 # Hex Men
 
-A master hub for seven independent projects by Jon Gosier: creating interfaces, inspecting design reasoning, testing rendered experiences, rehearsing workflows, evaluating simplification sharpening language and auditing developer workspaces with restricted approved cleanup.
+A master hub for eight independent projects by Jon Gosier: combining product ideas, creating interfaces, inspecting design reasoning, testing rendered experiences, rehearsing workflows, evaluating simplification, sharpening language and auditing developer workspaces with restricted approved cleanup.
 
 Hex Men is a playful nod to X-Men, whose character names inspired the collection. This is an independent collection with no official Marvel affiliation or endorsement. The collection name does not assign a character origin to every project.
 
@@ -21,6 +21,7 @@ Hex Men is a playful nod to X-Men, whose character names inspired the collection
 | [Shatterstar](https://github.com/jongos/Shatterstar#install-and-try-it) | Compare simpler options, protect recovery paths and question storage and memory costs. | [`shatterstar-product-simplification`](https://github.com/jongos/Shatterstar/blob/main/skills/shatterstar-product-simplification/SKILL.md). Public skill; recommendations do not authorize implementation deletion. |
 | [Mojo](https://github.com/jongos/Mojo#use-mojo) | Cut repetition while keeping your voice, facts and conditions that affect a decision. | [`mojo-language`](https://github.com/jongos/Mojo/blob/main/skills/mojo-language/SKILL.md). Write clear answers, product copy, instructions and agent updates. |
 | [Colossus](https://github.com/jongos/Colossus#build-and-use) | Survey workspace metadata on Windows, macOS or Linux. Separate cleanup permanently deletes eligible files on local Windows NTFS only after user approval of each exact plan. | [`colossus`](https://github.com/jongos/Colossus/blob/main/skills/colossus/SKILL.md). Rust CLI and Codex/Claude skill. v0.9.0 adds permanent deletion of supported regular files on local Windows NTFS after fresh approval of an exact plan; audits and the separate Python metadata survey remain read-only. Experimental; no redistribution license selected. |
+| [Incursion](https://github.com/jongos/Incursion#install) | Compare two or more product references and turn their strongest ideas into an original design and build plan. | [`incursion`](https://github.com/jongos/Incursion/blob/main/skills/incursion/SKILL.md). Implementation requires an explicit request. |
 
 Colossus cleanup scope and public access were checked against GitHub on 2026-10-30. Audit findings are not deletion authorization.
 
@@ -41,9 +42,11 @@ After making a skill available in a compatible host, example requests are:
 
 - `Use $colossus to audit this explicitly selected developer workspace. Do not execute cleanup.`
 
+- `Use $incursion to combine this queue screenshot and this repair log guide into a product plan. Preserve recovery.`
+
 - `Use $mojo-language to cut repetition, needless nuance and overly cautious language from this output.`
 
-For Style Science, begin with its README and integration documentation. The [Hex Men installer](INSTALL.md) manages six skill folders. Installing a skill grants no permission to change an application, run experiments or send external messages.
+For Style Science, begin with its README and integration documentation. The [Hex Men installer](INSTALL.md) manages seven skill folders. Installing a skill grants no permission to change an application, run experiments or send external messages.
 
 ## Catalog and maintenance
 

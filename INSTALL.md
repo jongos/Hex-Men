@@ -8,6 +8,7 @@ npx github:jongos/Hex-Men install dazzler mojo --dry-run
 npx github:jongos/Hex-Men install dazzler mojo
 npx github:jongos/Hex-Men install review
 npx github:jongos/Hex-Men update mojo
+npx github:jongos/Hex-Men install incursion
 npx github:jongos/Hex-Men update
 ```
 
@@ -15,7 +16,7 @@ npx github:jongos/Hex-Men update
 | --- | --- | --- |
 | design | Dazzler, Mojo | You need a visual direction and sharper copy. |
 | review | Spiral, Longshot, Shatterstar | You want to rehearse handoffs, test the interface and simplify the plan. |
-| all | Both bundles plus Colossus | You also want workspace auditing. |
+| all | Both bundles plus Incursion and Colossus | You also want product synthesis and workspace auditing. |
 
 Combine bundles and individual names in one command. Full skill identifiers also work. Each selection runs once. Choose a destination with `--dir PATH` on every command. The default is `~/.agents/skills`. For Claude Code, try `npx github:jongos/Hex-Men install design --dir ~/.claude/skills` in a shell that expands ~. Restart your agent to discover new skills.
 

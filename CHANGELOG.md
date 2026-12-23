@@ -1,5 +1,9 @@
 # Changelog
 
+## Incursion
+
+Added Incursion to the directory, individual installs and the all bundle.
+
 ## 2026-10-24 - Mojo
 
 **Added:** Mojo, a language skill that cuts repetition, needless nuance and overly cautious wording from AI outputs. Linked its source, skill entrypoint and usage from the collection.
