@@ -4,7 +4,7 @@
 
 ## Beyond Imitation
 
-Seven tools and skills that help AI agents reason about design, develop original solutions and explain their decisions.
+Eight tools and skills that help AI agents reason about design, develop original solutions and explain their decisions.
 
 [Read the manifesto](#the-hex-men-manifesto) · [Install skills](#assemble-your-team) · [Visit the website](https://jongos.github.io/Hex-Men/) · [Meet the team](#meet-the-team) · [Enter the Danger Room](#enter-the-danger-room) · [Skill names and prompts](REFERENCE.md) · [JSON catalog](catalog.json)
 
@@ -15,11 +15,11 @@ With Node.js 22.20+ and Git, preview a bundle, install it or add a single skill.
 ```sh
 npx github:jongos/Hex-Men install design --dry-run
 npx github:jongos/Hex-Men install design    # Dazzler and Mojo
-npx github:jongos/Hex-Men install longshot  # Add one skill
+npx github:jongos/Hex-Men install incursion # Add one skill
 npx github:jongos/Hex-Men update            # Refresh managed skills
 ```
 
-The **review** bundle includes Spiral, Longshot and Shatterstar. Use `npx github:jongos/Hex-Men install all` for all six skills. Colossus needs its separate CLI. Style Science is a standalone toolkit.
+The **review** bundle includes Spiral, Longshot and Shatterstar. Use `npx github:jongos/Hex-Men install all` for all seven skills. Colossus needs its separate CLI. Style Science is a standalone toolkit.
 
 [Browse bundles, preview changes and choose an install directory](INSTALL.md)
 
@@ -34,8 +34,9 @@ The **review** bundle includes Spiral, Longshot and Shatterstar. Use `npx github
 | [Simplify a product or implementation plan](https://github.com/jongos/Shatterstar#install-and-try-it) | **[Shatterstar](https://github.com/jongos/Shatterstar)** | Compare simpler options, protect recovery paths and question storage and memory costs. |
 | [Edit copy, documents or agent updates](https://github.com/jongos/Mojo#use-mojo) | **[Mojo](https://github.com/jongos/Mojo)** | Cut repetition while keeping your voice, facts and conditions that affect a decision. |
 | [Investigate disk usage](https://github.com/jongos/Colossus#build-and-use) | **[Colossus](https://github.com/jongos/Colossus)** | Survey workspace metadata on Windows, macOS or Linux. Separate cleanup permanently deletes eligible files on local Windows NTFS only after user approval of each exact plan. |
+| [Combine product ideas](https://github.com/jongos/Incursion#install) | **[Incursion](https://github.com/jongos/Incursion)** | Compare two or more product references and turn their strongest ideas into an original design and build plan. |
 
-**Picking your first recruit?** Start with Spiral while the workflow is still a sketch. Once you can click through it, send Longshot to check the result.
+**Picking your first recruit?** Have two products in mind? [Try Incursion](https://jongos.github.io/Incursion/) to map what each one does well. Start with Spiral while the workflow is still a sketch. Once you can click through it, send Longshot to check the result.
 
 ## The Hex Men Manifesto
 
