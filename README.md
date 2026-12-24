@@ -90,6 +90,10 @@ Keep the facts and personality. Cut repetition and needless caveats.
 
 [Landing page source](docs/index.html) · [Project catalog](catalog.json) · [Detailed collection reference](REFERENCE.md)
 
+## License
+
+Created by Jon Gosier. Original work is Apache-2.0; bundled fonts retain their own licenses and attribution (see `docs/fonts/`). See [LICENSE](LICENSE).
+
 ## Secret Identity
 
 Hex Men is a playful nod to X-Men and the character names that inspired the collection. Created by Jon Gosier. Independent projects; no official Marvel affiliation or endorsement.
