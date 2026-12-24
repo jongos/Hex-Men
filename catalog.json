@@ -17,7 +17,7 @@
         "name": "dazzler-frontend",
         "path": "skills/dazzler-frontend/SKILL.md"
       },
-      "getting_started": "https://github.com/jongos/Dazzler#start-with-the-outcome"
+      "getting_started": "https://github.com/jongos/Dazzler#install-dazzler"
     },
     {
       "name": "Longshot",
@@ -102,7 +102,7 @@
       },
       "visibility_at_verification": "public",
       "verified_on": "2026-10-30",
-      "getting_started": "https://github.com/jongos/Colossus#build-and-use"
+      "getting_started": "https://github.com/jongos/Colossus#install-on-windows"
     },
     {
       "name": "Incursion",

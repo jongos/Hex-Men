@@ -2,8 +2,10 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import * as fs from 'node:fs'
 import { join } from 'node:path'
+import { execFileSync } from 'node:child_process'
+import { fileURLToPath } from 'node:url'
 import { tmpdir } from 'node:os'
-import { run } from './hex-men.mjs'
+import { installRoot, run } from './hex-men.mjs'
 
 function setup(t) {
   const root = fs.mkdtempSync(join(tmpdir(), 'hex-test-'))
@@ -17,7 +19,7 @@ function setup(t) {
     fs.writeFileSync(join(dest, 'content'), String(calls.length))
     return String(calls.length)
   }
-  return { root, dir, calls, invoke: (args, source = fetch) => run([...args, '--dir', dir], source) }
+  return { root, dir, calls, fetch, invoke: (args, source = fetch) => run([...args, '--dir', dir], source) }
 }
 
 test('preview is offline and overlapping choices install once', t => {
@@ -65,4 +67,38 @@ test('Incursion installs alone and once in all', t => {
   bundle.invoke(['install', 'all', 'incursion'])
   assert.equal(bundle.calls.length, 7)
   assert.equal(bundle.calls.filter(name => name === 'Incursion').length, 1)
+})
+
+test('destinations belong to the invoking user or chosen project', t => {
+  const {root, calls, fetch} = setup(t)
+  const home = join(root, 'A different user')
+  const project = join(root, 'A project', '.agents', 'skills')
+  assert.equal(installRoot(undefined, home), join(home, '.agents', 'skills'))
+  assert.equal(installRoot('~', home), home)
+  for (const dir of ['~/.claude/skills', '~\\.claude\\skills']) {
+    assert.equal(installRoot(dir, home), join(home, '.claude', 'skills'))
+  }
+  assert.equal(installRoot('.agents/skills', home), join(process.cwd(), '.agents', 'skills'))
+  assert.equal(installRoot(project, home), project)
+  assert.throws(() => installRoot(' ', home), /non-empty/)
+  assert.throws(() => installRoot('~other/skills', home), /own home/)
+  run(['install', 'all', '--dir', project], fetch)
+  assert.equal(calls.length, 7)
+  for (const {skill} of JSON.parse(fs.readFileSync(new URL('./catalog.json', import.meta.url))).projects) {
+    if (skill) assert.ok(fs.existsSync(join(project, skill.name, 'SKILL.md')))
+  }
+  assert.equal(fs.existsSync(home), false)
+})
+
+test('CLI uses the current home even when the working directory differs', t => {
+  const {root} = setup(t)
+  const home = join(root, 'Test profile')
+  const cli = fileURLToPath(new URL('./hex-men.mjs', import.meta.url))
+  const preview = (...args) => execFileSync(process.execPath,
+    [cli, 'install', 'incursion', '--dry-run', ...args],
+    { cwd: root, encoding: 'utf8', env: { ...process.env, HOME: home, USERPROFILE: home } })
+  assert.ok(preview().includes(join(home, '.agents', 'skills', 'incursion')))
+  assert.ok(preview('--dir', '~/.claude/skills').includes(join(home, '.claude', 'skills', 'incursion')))
+  assert.ok(preview('--dir', '.agents/skills').includes(join(root, '.agents', 'skills', 'incursion')))
+  assert.deepEqual(fs.readdirSync(root), [])
 })

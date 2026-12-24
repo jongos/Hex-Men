@@ -1,5 +1,9 @@
 # Changelog
 
+## Portable destinations
+
+The installer now expands quoted home paths for install and update. Added destination checks for alternative home folders and project paths with spaces.
+
 ## Incursion
 
 Added Incursion to the directory, individual installs and the all bundle.

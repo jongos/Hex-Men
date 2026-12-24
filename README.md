@@ -21,19 +21,21 @@ npx github:jongos/Hex-Men update            # Refresh managed skills
 
 The **review** bundle includes Spiral, Longshot and Shatterstar. Use `npx github:jongos/Hex-Men install all` for all seven skills. Colossus needs its separate CLI. Style Science is a standalone toolkit.
 
+By default the installer puts skills in `.agents/skills` under your home folder. For a project-only install, run from the project root and add `--dir .agents/skills` to install and update commands.
+
 [Browse bundles, preview changes and choose an install directory](INSTALL.md)
 
 ## Meet the Team
 
 | Choose a task | Project | What you get |
 |---|---|---|
-| [Design a site, app, report or deck](https://github.com/jongos/Dazzler#start-with-the-outcome) | **[Dazzler](https://github.com/jongos/Dazzler)** | Shape typography, color, layout and imagery around the task and your brand. |
+| [Design a site, app, report or deck](https://github.com/jongos/Dazzler#install-dazzler) | **[Dazzler](https://github.com/jongos/Dazzler)** | Shape typography, color, layout and imagery around the task and your brand. |
 | [Test a working interface](https://github.com/jongos/Longshot#give-it-a-goal) | **[Longshot](https://github.com/jongos/Longshot)** | Follow visible cues, check the result and capture steps to reproduce obstacles. |
 | [Check a design requirement](https://github.com/jongos/style-science#try-the-core) | **[Style Science](https://github.com/jongos/style-science)** | Compare observations with declared requirements in JavaScript or Python. See what passes, fails or remains unknown. |
 | [Rehearse a handoff](https://github.com/jongos/Spiral#rehearse-a-workflow) | **[Spiral](https://github.com/jongos/Spiral)** | Trace what each person can see and do when a decision arrives late or a notification fails. |
 | [Simplify a product or implementation plan](https://github.com/jongos/Shatterstar#install-and-try-it) | **[Shatterstar](https://github.com/jongos/Shatterstar)** | Compare simpler options, protect recovery paths and question storage and memory costs. |
 | [Edit copy, documents or agent updates](https://github.com/jongos/Mojo#use-mojo) | **[Mojo](https://github.com/jongos/Mojo)** | Cut repetition while keeping your voice, facts and conditions that affect a decision. |
-| [Investigate disk usage](https://github.com/jongos/Colossus#build-and-use) | **[Colossus](https://github.com/jongos/Colossus)** | Survey workspace metadata on Windows, macOS or Linux. Separate cleanup permanently deletes eligible files on local Windows NTFS only after user approval of each exact plan. |
+| [Investigate disk usage](https://github.com/jongos/Colossus#install-on-windows) | **[Colossus](https://github.com/jongos/Colossus)** | Survey workspace metadata on Windows, macOS or Linux. Separate cleanup permanently deletes eligible files on local Windows NTFS only after user approval of each exact plan. |
 | [Combine product ideas](https://github.com/jongos/Incursion#install) | **[Incursion](https://github.com/jongos/Incursion)** | Compare two or more product references and turn their strongest ideas into an original design and build plan. |
 
 **Picking your first recruit?** Have two products in mind? [Try Incursion](https://jongos.github.io/Incursion/) to map what each one does well. Start with Spiral while the workflow is still a sketch. Once you can click through it, send Longshot to check the result.

@@ -65,6 +65,15 @@ function download(project, output) {
   }
 }
 
+export function installRoot(dir, home = homedir()) {
+  if (dir === undefined) return join(home, '.agents', 'skills')
+  check(dir.trim(), 'Provide a non-empty --dir path')
+  if (dir === '~') return home
+  if (/^~[\\/]/.test(dir)) return join(home, dir.slice(2).replaceAll('\\', '/'))
+  check(!dir.startsWith('~'), 'Use ~/ for your own home or supply an explicit path')
+  return resolve(dir)
+}
+
 export function run(args, fetchSkill = download) {
   const { positionals: [command = 'help', ...names], values } = parseArgs({
     args, allowPositionals: true, options: {
@@ -72,7 +81,7 @@ export function run(args, fetchSkill = download) {
     }
   })
   if (values.help || ['help','list'].includes(command)) {
-    console.log('hex-men install <skill|bundle> ... | update [skill|bundle ...] | list\nOptions: --dir PATH (default ~/.agents/skills)  --dry-run')
+    console.log('hex-men install <skill|bundle> ... | update [skill|bundle ...] | list\nOptions: --dir PATH (default .agents/skills under your home folder)  --dry-run')
     for (const p of skills) console.log(p.name.toLowerCase(), '→', p.skill.name)
     for (const [name, list] of Object.entries(bundles)) console.log(name, '=', list.join(', '))
     console.log('Style Science is a toolkit: https://github.com/jongos/style-science#try-the-core')
@@ -80,7 +89,7 @@ export function run(args, fetchSkill = download) {
   }
   check(['install','update'].includes(command), 'Unknown command. Run hex-men list.')
   check(command === 'update' || names.length, 'Choose a skill or bundle. Run hex-men list.')
-  const root = resolve(values.dir ?? join(homedir(), '.agents', 'skills'))
+  const root = installRoot(values.dir)
   const selected = new Set()
   for (const raw of names) {
     const key = raw.toLowerCase()

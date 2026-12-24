@@ -18,9 +18,14 @@ npx github:jongos/Hex-Men update
 | review | Spiral, Longshot, Shatterstar | You want to rehearse handoffs, test the interface and simplify the plan. |
 | all | Both bundles plus Incursion and Colossus | You also want product synthesis and workspace auditing. |
 
-Combine bundles and individual names in one command. Full skill identifiers also work. Each selection runs once. Choose a destination with `--dir PATH` on every command. The default is `~/.agents/skills`. For Claude Code, try `npx github:jongos/Hex-Men install design --dir ~/.claude/skills` in a shell that expands ~. Restart your agent to discover new skills.
+Combine bundles and individual names in one command. Full skill identifiers also work. Each selection runs once. By default the installer creates `.agents/skills` in the current user’s home folder. Check the exact destination with `--dry-run`. For a project-only install, run these from the project root.
 
-[Style Science](https://github.com/jongos/style-science#try-the-core) is a separate toolkit. For [Colossus](https://github.com/jongos/Colossus#build-and-use), build the Rust CLI separately and put it on PATH. Installing the skill never runs cleanup.
+```sh
+npx github:jongos/Hex-Men install incursion --dir .agents/skills
+npx github:jongos/Hex-Men update incursion --dir .agents/skills
+```
+
+Use the same directory for updates. A relative path starts in the directory where you run the command. A quoted `~` at the start of a path expands to your own home folder, even in shells that pass it literally. For Claude Code, try `npx github:jongos/Hex-Men install design --dir "~/.claude/skills"`. For another host, pass its skills directory with `--dir`. Choose one scope to avoid duplicates. If you already have a working copy, keep using its installer and location. Restart your agent to discover new skills.
 
 ## Updates and recovery
 
