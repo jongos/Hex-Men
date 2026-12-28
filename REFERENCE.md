@@ -21,7 +21,7 @@ Hex Men is a playful nod to X-Men, whose character names inspired the collection
 | [Shatterstar](https://github.com/jongos/Shatterstar#install-and-try-it) | Compare simpler options, protect recovery paths and question storage and memory costs. | [`shatterstar-product-simplification`](https://github.com/jongos/Shatterstar/blob/main/skills/shatterstar-product-simplification/SKILL.md). Public skill; recommendations do not authorize implementation deletion. |
 | [Mojo](https://github.com/jongos/Mojo#use-mojo) | Cut repetition while keeping your voice, facts and conditions that affect a decision. | [`mojo-language`](https://github.com/jongos/Mojo/blob/main/skills/mojo-language/SKILL.md). Write clear answers, product copy, instructions and agent updates. |
 | [Colossus](https://github.com/jongos/Colossus#install-on-windows) | Survey workspace metadata on Windows, macOS or Linux. Separate cleanup permanently deletes eligible files on local Windows NTFS only after user approval of each exact plan. | [`colossus`](https://github.com/jongos/Colossus/blob/main/skills/colossus/SKILL.md). Rust CLI and Codex/Claude skill. v0.9.0 adds permanent deletion of supported regular files on local Windows NTFS after fresh approval of an exact plan; audits and the separate Python metadata survey remain read-only. Experimental; no redistribution license selected. |
-| [Incursion](https://github.com/jongos/Incursion#install) | Compare two or more product references and turn their strongest ideas into an original design and build plan. | [`incursion`](https://github.com/jongos/Incursion/blob/main/skills/incursion/SKILL.md). Implementation requires an explicit request. |
+| [Incursion](https://github.com/jongos/Incursion#install) | Start with a rough idea or combine several references. Incursion borrows a rule from another field to invent a new way to solve your problem. | [`incursion`](https://github.com/jongos/Incursion/blob/main/skills/incursion/SKILL.md). Implementation requires an explicit request. |
 
 Colossus cleanup scope and public access were checked against GitHub on 2026-10-30. Audit findings are not deletion authorization.
 
@@ -42,6 +42,7 @@ After making a skill available in a compatible host, example requests are:
 
 - `Use $colossus to audit this explicitly selected developer workspace. Do not execute cleanup.`
 
+- `Use $incursion to help our group chat turn saved restaurant suggestions into dinner plans.`
 - `Use $incursion to combine this queue screenshot and this repair log guide into a product plan. Preserve recovery.`
 
 - `Use $mojo-language to cut repetition, needless nuance and overly cautious language from this output.`

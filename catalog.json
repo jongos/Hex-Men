@@ -109,8 +109,8 @@
       "repository": "https://github.com/jongos/Incursion",
       "default_branch": "main",
       "visibility_at_verification": "public",
-      "verified_on": "2026-12-23",
-      "role": "Compare two or more product references and turn their strongest ideas into an original design and build plan.",
+      "verified_on": "2026-12-28",
+      "role": "Start with a rough idea or combine several references. Incursion borrows a rule from another field to invent a new way to solve your problem.",
       "status": "Codex skill for product synthesis. Plans by default.",
       "entrypoint": "README.md",
       "skill": {

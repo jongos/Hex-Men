@@ -36,9 +36,9 @@ By default the installer puts skills in `.agents/skills` under your home folder.
 | [Simplify a product or implementation plan](https://github.com/jongos/Shatterstar#install-and-try-it) | **[Shatterstar](https://github.com/jongos/Shatterstar)** | Compare simpler options, protect recovery paths and question storage and memory costs. |
 | [Edit copy, documents or agent updates](https://github.com/jongos/Mojo#use-mojo) | **[Mojo](https://github.com/jongos/Mojo)** | Cut repetition while keeping your voice, facts and conditions that affect a decision. |
 | [Investigate disk usage](https://github.com/jongos/Colossus#install-on-windows) | **[Colossus](https://github.com/jongos/Colossus)** | Survey workspace metadata on Windows, macOS or Linux. Separate cleanup permanently deletes eligible files on local Windows NTFS only after user approval of each exact plan. |
-| [Combine product ideas](https://github.com/jongos/Incursion#install) | **[Incursion](https://github.com/jongos/Incursion)** | Compare two or more product references and turn their strongest ideas into an original design and build plan. |
+| [Combine product ideas](https://github.com/jongos/Incursion#install) | **[Incursion](https://github.com/jongos/Incursion)** | Start with a rough idea or combine several references. Incursion borrows a rule from another field to invent a new way to solve your problem. |
 
-**Picking your first recruit?** Have two products in mind? [Try Incursion](https://jongos.github.io/Incursion/) to map what each one does well. Start with Spiral while the workflow is still a sketch. Once you can click through it, send Longshot to check the result.
+**Picking your first recruit?** Have half an idea? [Try Incursion](https://jongos.github.io/Incursion/) to find a surprising second ingredient. Start with Spiral while the workflow is still a sketch. Once you can click through it, send Longshot to check the result.
 
 ## The Hex Men Manifesto
 
